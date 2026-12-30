@@ -161,3 +161,4 @@ a.btn{white-space:nowrap}
 
 .reach{display:flex;gap:8px;margin-top:14px}.reach .btn{flex:1;text-align:center;justify-content:center;text-decoration:none}.nw{white-space:nowrap}.lt{margin-top:14px;padding-top:12px;border-top:1px solid var(--line,#d9d7d6)}
 p.meta.sev{margin:18px 0 0}#reg .msg:not(:empty){margin-top:14px}
+.reg .shut+.shut{margin-top:10px}
